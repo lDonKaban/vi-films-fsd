@@ -1,9 +1,0 @@
-<aside class="sidebar">
-    <nav *ngIf="id">
-        <ul>
-            <li [routerLink]="['/users']" routerLinkActive="router-link-active">&laquo; Main page</li>
-            <li [routerLink]="['/users', id, 'posts']" routerLinkActive="router-link-active">User posts</li>
-            <li [routerLink]="['/users', id, 'albums']" routerLinkActive="router-link-active">User albums</li>
-        </ul>
-    </nav>
-</aside>
